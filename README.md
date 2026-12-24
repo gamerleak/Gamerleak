@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./assets/banner-hero.jpg" alt="Gamerleak — Solo Dev // AI-Agent Powered" width="100%" />
+  <img src="./assets/dandadan-okarun-transform.gif" alt="Dandadan — Okarun Turbo Form // Gamerleak" width="100%" />
 
   <br /><br />
 
-  <img src="https://img.shields.io/badge/DEV_SOLO-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Dev Solo" />
-  <img src="https://img.shields.io/badge/AI--AGENT_POWERED-0D1117?style=for-the-badge&logo=dependabot&logoColor=A855F7" alt="AI-Agent Powered" />
-  <img src="https://img.shields.io/badge/GAME_DEV_%26_TOOLING-0D1117?style=for-the-badge&logo=itchdotio&logoColor=2DD4BF" alt="Game Dev & Tooling" />
-  <img src="https://img.shields.io/badge/AUTOMA%C3%87%C3%83O-0D1117?style=for-the-badge&logo=probot&logoColor=F59E0B" alt="Automação" />
+  <img src="https://img.shields.io/badge/DEV_SOLO-0D0D14?style=for-the-badge&logo=github&logoColor=EF233C" alt="Dev Solo" />
+  <img src="https://img.shields.io/badge/AI--AGENT_POWERED-0D0D14?style=for-the-badge&logo=dependabot&logoColor=A855F7" alt="AI-Agent Powered" />
+  <img src="https://img.shields.io/badge/GAME_DEV_%26_TOOLING-0D0D14?style=for-the-badge&logo=itchdotio&logoColor=EF233C" alt="Game Dev & Tooling" />
+  <img src="https://img.shields.io/badge/AUTOMA%C3%87%C3%83O-0D0D14?style=for-the-badge&logo=probot&logoColor=A855F7" alt="Automação" />
 
   <h3>
     Um dev solo construindo em velocidade de estúdio com agentes de IA.
@@ -37,7 +37,7 @@ perfil:
 ### Um Dev, Um Esquadrão de Agentes
 
 <div align="center">
-  <img src="./assets/ai-agents-workflow.jpg" alt="Fluxo de trabalho Solo Dev orquestrando agentes de IA" width="100%" />
+  <img src="./assets/dandadan-okarun-turbogranny-sprint.gif" alt="Dandadan — Okarun e Vovó Turbo em alta velocidade // Esquadrão de Agentes" width="100%" />
 </div>
 
 <br />
@@ -54,14 +54,14 @@ perfil:
 ### Ecossistema & Interesses
 
 <div align="center">
-  <img src="https://img.shields.io/badge/AI_Agents-111827?style=flat-square&logo=dependabot&logoColor=38BDF8" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/LLM_Workflows-111827?style=flat-square&logo=anthropic&logoColor=A855F7" alt="LLM Workflows" />
-  <img src="https://img.shields.io/badge/Game_Dev-111827?style=flat-square&logo=itchdotio&logoColor=2DD4BF" alt="Game Dev" />
-  <img src="https://img.shields.io/badge/Dev_Tooling-111827?style=flat-square&logo=gnubash&logoColor=F59E0B" alt="Dev Tooling" />
-  <img src="https://img.shields.io/badge/Automation-111827?style=flat-square&logo=githubactions&logoColor=38BDF8" alt="Automation" />
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Git_%26_CLI-111827?style=flat-square&logo=git&logoColor=F59E0B" alt="Git & CLI" />
+  <img src="https://img.shields.io/badge/AI_Agents-120E1A?style=flat-square&logo=dependabot&logoColor=EF233C" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/LLM_Workflows-120E1A?style=flat-square&logo=anthropic&logoColor=A855F7" alt="LLM Workflows" />
+  <img src="https://img.shields.io/badge/Game_Dev-120E1A?style=flat-square&logo=itchdotio&logoColor=EF233C" alt="Game Dev" />
+  <img src="https://img.shields.io/badge/Dev_Tooling-120E1A?style=flat-square&logo=gnubash&logoColor=A855F7" alt="Dev Tooling" />
+  <img src="https://img.shields.io/badge/Automation-120E1A?style=flat-square&logo=githubactions&logoColor=EF233C" alt="Automation" />
+  <img src="https://img.shields.io/badge/Python-120E1A?style=flat-square&logo=python&logoColor=A855F7" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-120E1A?style=flat-square&logo=typescript&logoColor=EF233C" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Git_%26_CLI-120E1A?style=flat-square&logo=git&logoColor=A855F7" alt="Git & CLI" />
 </div>
 
 ---
@@ -75,7 +75,7 @@ perfil:
 ---
 
 <div align="center">
-  <img src="./assets/avatar-anime.jpg" alt="Avatar anime GameLeak" width="96" />
+  <img src="./assets/dandadan-okarun-dark-ultrawide.jpg" alt="Dandadan — Okarun Turbo Form // Dark Ultrawide Banner" width="100%" />
   <br /><br />
   <sub><strong>GameLeak</strong> — Construindo solo, escalando com agentes de IA.</sub>
 </div>
