@@ -4,8 +4,8 @@
   <br /><br />
 
   <img src="https://img.shields.io/badge/DEV_SOLO-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Dev Solo" />
-  <img src="https://img.shields.io/badge/AI--AGENT_POWERED-0D1117?style=for-the-badge&logo=openai&logoColor=A855F7" alt="AI-Agent Powered" />
-  <img src="https://img.shields.io/badge/GAME_DEV_%26_TOOLING-0D1117?style=for-the-badge&logo=gamepad&logoColor=2DD4BF" alt="Game Dev & Tooling" />
+  <img src="https://img.shields.io/badge/AI--AGENT_POWERED-0D1117?style=for-the-badge&logo=dependabot&logoColor=A855F7" alt="AI-Agent Powered" />
+  <img src="https://img.shields.io/badge/GAME_DEV_%26_TOOLING-0D1117?style=for-the-badge&logo=itchdotio&logoColor=2DD4BF" alt="Game Dev & Tooling" />
   <img src="https://img.shields.io/badge/AUTOMA%C3%87%C3%83O-0D1117?style=for-the-badge&logo=probot&logoColor=F59E0B" alt="Automação" />
 
   <h3>
